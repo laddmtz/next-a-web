@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>next a web - Votre Avenir Numérique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #0d0d1a;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #111126;
+        }
+
+        header a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #aaa;
+        }
+
+        .hero a {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background-color: #7b5cf5;
+            color: #fff;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid #7b5cf5;
+            color: #7b5cf5;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-top: 40px;
+        }
+
+        .services {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #111126;
+            padding: 20px;
+            border-radius: 10px;
+            width: 250px;
+            text-align: left;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        .card ul {
+            list-style: none;
+            margin-bottom: 15px;
+        }
+
+        .card ul li {
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: #0a0a14;
+        }
+
+        .contact h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .contact form {
+            max-width: 500px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input, 
+        .contact textarea {
+            padding: 10px;
+            border-radius: 6px;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .contact button {
+            padding: 12px;
+            border-radius: 6px;
+            border: none;
+            background-color: #7b5cf5;
+            color: #fff;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111126;
+            color: #777;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Hibi</div>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Créez Votre <span style="color:#7b5cf5;">Avenir Numérique</span></h1>
+    <p>Transformez votre entreprise avec des solutions web de pointe, des sites élégants aux plateformes e-commerce puissantes.</p>
+    <a href="#contact" class="btn-primary">Démarrer Votre Projet</a>
+    <a href="#services" class="btn-secondary">Voir Nos Réalisations</a>
+
+    <div class="stats">
+        <div>
+            <strong>510+</strong>
+            <p>Projets complétés</p>
+        </div>
+        <div>
+            <strong>98%</strong>
+            <p>Client satisfaction</p>
+        </div>
+        <div>
+            <strong>24/7</strong>
+            <p>Support disponible</p>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <h2>Nos Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Présence en ligne</h3>
+            <p>250€</p>
+            <ul>
+                <li>1-3 pages</li>
+                <li>Design responsive</li>
+                <li>Formulaire de contact</li>
+                <li>Intégration sociale</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Site professionnel</h3>
+            <p>750€</p>
+            <ul>
+                <li>3-7 pages</li>
+                <li>Design personnalisé</li>
+                <li>Galerie/Portfolio</li>
+                <li>SEO de base</li>
+                <li>Animations</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Solution e-commerce</h3>
+            <p>2,500€</p>
+            <ul>
+                <li>Jusqu'à 50 produits</li>
+                <li>Plateforme sécurisée</li>
+                <li>SEO avancé</li>
+                <li>Animations</li>
+                <li>Formation client</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contactez-nous</h2>
+    <form action="mailto:yumz.help@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="nom" placeholder="Votre Nom" required>
+        <input type="email" name="email" placeholder="Votre Email" required>
+        <textarea name="message" rows="6" placeholder="Votre Message" required></textarea>
+        <button type="submit">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 nab Tous droits réservés.
+</footer>
+
+</body>
+</html>
